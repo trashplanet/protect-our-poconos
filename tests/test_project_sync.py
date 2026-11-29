@@ -40,7 +40,8 @@ class ProjectSyncTests(unittest.TestCase):
         self.assertNotIn('smithfield-gateway.deadline-iso', values)
         self.assertNotIn('pennsylvania-glacial-till.deadline-iso', values)
         self.assertIn('December 9, 2026', values['smithfield.hearing-update'])
-        self.assertIn('October 28 proceeding’s outcome has not been independently verified', values['smithfield.hearing-update'])
+        self.assertIn('the October 28 hearing addressed party status', values['smithfield.hearing-update'])
+        self.assertIn('by the end of December 8', values['smithfield.hearing-update'])
 
     def test_categories_change_derived_totals(self):
         changed = self.tracker.replace('data-category="rumors"', 'data-category="data-centers"')

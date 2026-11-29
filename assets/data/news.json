@@ -76,7 +76,7 @@
     ],
     "relatedProject": "project-hazelnut",
     "summary": "Hazle Township posted a revised November 5 review draft that would create an Energy and Technology Overlay District. Within that proposed overlay, the draft would permit data centers and accessory uses by right, subject to the draft’s other requirements. The ordinance has not been adopted, and the zoning process does not approve Project Hazelnut or resolve its separate court appeal.",
-    "contextNote": "November 5 is the date printed on the township review draft; this site added it November 9. The draft replaces the earlier zoning description in this site’s October 25 meeting article. November 21 verification update: the township also posted proposed overlay maps dated November 11. These depict draft zoning, not Project Hazelnut approval. The township has not posted an enacted ordinance in the reviewed materials.",
+    "contextNote": "November 5 is the date printed on the township review draft; this site added it November 9. The draft replaces the earlier zoning description in this site’s October 25 meeting article. November 21 verification update: the township also posted proposed overlay maps dated November 11. These depict draft zoning, not Project Hazelnut approval. The township has not posted an enacted ordinance in the reviewed materials. November 29 update: A reproduced township legal notice lists a December 7 public hearing at 6 PM at Hazleton Area High School, followed by a special meeting where supervisors may consider enactment.",
     "url": "https://www.hazletownship.com/documents/data-center-ordinance",
     "supportingSources": [
       {
@@ -86,6 +86,10 @@
       {
         "label": "Official proposed overlay with parcel data · November 11 PDF",
         "url": "https://www.hazletownship.com/images/HZLE-DATA_DataCenterOverlay_WithParcelData_20261111.pdf"
+      },
+      {
+        "label": "Reproduced Hazle Township legal notice · December 7 hearing",
+        "url": "https://www.noticeregistry.com/pennsylvania/notice/public-hearing-hazle-township-2494496"
       }
     ]
   },
@@ -169,12 +173,16 @@
       "Local Projects"
     ],
     "summary": "DTA Alliance and affiliated applicants filed a curative amendment seeking to establish a data-center overlay on approximately 55 acres in Bowmanstown Borough. The proposal includes a 375,000-square-foot building near Ore and Ridge Streets and is related to the larger proposed Lower Towamensing data-center campus. The filing challenges existing zoning restrictions; it does not constitute approval of the requested overlay or construction.",
-    "contextNote": "Times News published this report October 10; this site added it October 30. The filing proposes an infrastructure connection with the neighboring Lower Towamensing site. November 16 verification update: Bowmanstown Borough’s November 10 council agenda lists a data-center hearing for December 2, 2026. The agenda says council was considering a larger venue; a final time, venue, or separate hearing notice has not been independently verified. Neither zoning approval nor construction authorization is established.",
+    "contextNote": "Times News published the original report October 10. Bowmanstown’s November 10 agenda listed a December 2 hearing. On November 27, Times News quoted the borough zoning officer confirming that it was postponed at the applicant’s request. No replacement date has been announced in the records reviewed.",
     "url": "https://www.tnonline.com/20261010/dta-plans-center-in-bowmanstown375000-square-foot-building-to-be-used-for-cooling-equipment/",
     "supportingSources": [
       {
         "label": "Official Bowmanstown Borough Council agenda · November 10",
         "url": "https://bowmanstown.org/document/council-agenda-november-10th-2026/"
+      },
+      {
+        "label": "Times News · November 27 postponement",
+        "url": "https://www.tnonline.com/20261127/dta-requests-bowmanstown-postponement/"
       }
     ],
     "id": "story-42",
@@ -194,9 +202,15 @@
       "Meetings & Hearings"
     ],
     "relatedProject": "smithfield-gateway",
-    "summary": "Smithfield Township and the applicant reached an October 21 agreement limiting the scheduled October 28 Board hearing to party-status matters. The township now lists a continued conditional-use hearing for December 9, 2026. The October 28 proceeding’s outcome has not been independently verified.",
-    "contextNote": "Historical township correspondence about the October 28 schedule, not a record of what occurred. The procedural agreement did not establish a Planning Commission recommendation or grant conditional-use or construction approval. Check the township project hub for a verified outcome and any new hearing notice. November 11 verification update: the township project page now lists a continued conditional-use hearing for December 9, 2026, at 6 PM at J.T. Lambert Intermediate School. The October 28 proceeding’s outcome remains unverified.",
-    "url": "https://smithfieldtownship.com/wp-content/uploads/2026/10/2026.10.21-Response-to-Applicant.pdf"
+    "summary": "Smithfield Township and the applicant reached an October 21 agreement limiting the scheduled October 28 Board hearing to party-status matters. The township now lists a continued conditional-use hearing for December 9, 2026. The township confirmed October 28 was limited to party status and posted revised plans November 25.",
+    "contextNote": "The October 21 correspondence records the planned scope of the October 28 hearing. The township’s November 25 update confirms that the October 28 hearing took place and concerned party status. December 9 is the last hearing at which the Board will consider party-status applications. Email applications by the end of December 8 or bring them to the hearing.",
+    "url": "https://smithfieldtownship.com/wp-content/uploads/2026/10/2026.10.21-Response-to-Applicant.pdf",
+    "supportingSources": [
+      {
+        "label": "Official township update · revised plans and party-status instructions",
+        "url": "https://smithfieldtownship.com/odp/gatewaydc/"
+      }
+    ]
   },
   {
     "id": "story-29",
