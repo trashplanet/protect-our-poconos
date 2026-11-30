@@ -140,7 +140,10 @@ class PublicBuildTests(unittest.TestCase):
         self.assertNotIn('datetime="2026-11-16T18:00:00-05:00"', deadlines)
         self.assertNotIn('datetime="2026-11-23T17:30:00-05:00"', deadlines)
         self.assertIn('DEC 7, 2026 · WRITTEN COMMENTS DUE', deadlines)
-        self.assertNotIn('datetime="2026-12-02"', deadlines)
+        self.assertIn('DEC 2, 2026 · WRITTEN COMMENTS DUE', deadlines)
+        self.assertIn('Shawnee–Walker — DEP Stormwater Permit Comments', deadlines)
+        self.assertNotIn('Bowmanstown — Data-Center Curative-Amendment Hearing', deadlines)
+        self.assertLess(deadlines.index('DEC 2, 2026'), deadlines.index('DEC 7, 2026'))
         self.assertIn('datetime="2026-12-07T18:00:00-05:00"', deadlines)
         self.assertIn('datetime="2026-12-09T18:00:00-05:00"', deadlines)
         self.assertIn('datetime="2026-12-17T18:00:00-05:00"', deadlines)
@@ -151,8 +154,8 @@ class PublicBuildTests(unittest.TestCase):
         self.assertLess(deadlines.index('DEC 9, 2026'), deadlines.index('DEC 17, 2026'))
         home = (build.OUT / 'index.html').read_text()
         next_card = re.search(r'<a class="meeting-card hero-meeting-card".*?</a>', home, re.S)[0]
-        self.assertIn('MONDAY, DECEMBER 7 · 6 PM', next_card)
-        self.assertIn('Westfall Township data-center ordinance hearing', next_card)
+        self.assertIn('WEDNESDAY, DECEMBER 2 · COMMENTS DUE', next_card)
+        self.assertIn('Shawnee–Walker stormwater permit comments', next_card)
         self.assertNotIn('Tobyhanna zoning challenge', next_card)
         self.assertNotIn('DATE PENDING · DECEMBER 2026', deadlines)
         for route in ['news/index.html', 'index.html']:
