@@ -105,13 +105,17 @@
       "Data Center Policy"
     ],
     "relatedProject": null,
-    "summary": "House Bill 2888 was introduced November 4 and referred to the House Energy Committee. The proposal addresses reporting and plans for energy, water, ratepayer protection and community benefits at hyperscale data centers, with roles for state agencies and municipalities. It has not passed committee or become law.",
-    "contextNote": "The bill was introduced and referred November 4; this site added it November 9. The General Assembly bill page lists referral to Energy as the latest action and shows no votes or committee meetings. Proposed requirements should not be described as current Pennsylvania law.",
+    "summary": "House Bill 2888 was introduced November 4 and referred to the House Energy Committee. The proposal addresses reporting and plans for energy, water, ratepayer protection and community benefits at hyperscale data centers, with roles for state agencies and municipalities. The bill did not advance out of committee before the 2025–2026 session ended November 30.",
+    "contextNote": "The bill was introduced and referred November 4; this site added it November 9. The General Assembly bill page lists referral to Energy as the latest action and shows no votes or committee meetings. The bill ended the session without becoming law. Its November 4 introduction date is retained.",
     "url": "https://www.palegis.us/legislation/bills/2025/0/HB2888",
     "supportingSources": [
       {
         "label": "Official bill text · PN 4117",
         "url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2888/PN4117"
+      },
+      {
+        "label": "Pennsylvania State Association of Township Supervisors · end-of-session context",
+        "url": "https://digpub.psats.org/articles/legislative-update?article_id=5231681&i=872850"
       }
     ]
   },
