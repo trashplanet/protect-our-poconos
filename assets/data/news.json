@@ -76,7 +76,7 @@
     ],
     "relatedProject": "project-hazelnut",
     "summary": "Hazle Township posted a revised November 5 review draft that would create an Energy and Technology Overlay District. Within that proposed overlay, the draft would permit data centers and accessory uses by right, subject to the draft’s other requirements. The ordinance has not been adopted, and the zoning process does not approve Project Hazelnut or resolve its separate court appeal.",
-    "contextNote": "November 5 is the date printed on the township review draft; this site added it November 9. The draft replaces the earlier zoning description in this site’s October 25 meeting article. November 21 verification update: the township also posted proposed overlay maps dated November 11. These depict draft zoning, not Project Hazelnut approval. The township has not posted an enacted ordinance in the reviewed materials. November 29 update: A reproduced township legal notice lists a December 7 public hearing at 6 PM at Hazleton Area High School, followed by a special meeting where supervisors may consider enactment.",
+    "contextNote": "November 5 is the date printed on the township review draft; this site added it November 9. The draft replaces the earlier zoning description in this site’s October 25 meeting article. November 21 verification update: the township also posted proposed overlay maps dated November 11. These depict draft zoning, not Project Hazelnut approval. The township has not posted an enacted ordinance in the reviewed materials. November 29 update: A reproduced township legal notice lists a December 7 public hearing at 6 PM at Hazleton Area High School, followed by a special meeting where supervisors may consider enactment. December 5 update: The township postponed the December 7 hearing and the special meeting that was to follow. The proposed ordinance remains under consideration. The township will advertise a new hearing date.",
     "url": "https://www.hazletownship.com/documents/data-center-ordinance",
     "supportingSources": [
       {
@@ -90,6 +90,10 @@
       {
         "label": "Reproduced Hazle Township legal notice · December 7 hearing",
         "url": "https://www.noticeregistry.com/pennsylvania/notice/public-hearing-hazle-township-2494496"
+      },
+      {
+        "label": "Official township postponement notice",
+        "url": "https://www.hazletownship.com/images/Postponement_notice_for_12.7.26_hearing_and_special_meeting.pdf"
       }
     ]
   },
@@ -270,7 +274,7 @@
     "source": "Times Leader / Luzerne County",
     "type": "Official County Update",
     "summary": "Luzerne County Council discussed a proposed data-center zoning amendment at its October 27 work session. The county Planning Commission recommended revised language November 12 clarifying when a data center could qualify as “essential” for restricted backup-generator operation. The proposal would establish special-exception review and operating standards in 19 county-zoned municipalities; County Council has not adopted it.",
-    "contextNote": "The October 27 work session and separate 5:55 PM public hearing concerned different matters; that public hearing was not on the data-center ordinance. November 14 verification update: the county’s November 12 Planning Commission agenda contains the proposed “essential” definition, and Times Leader reports that the commission recommended the amended draft to County Council. Times Leader reports a council hearing is scheduled for December 8, but a current official council hearing notice has not yet been independently verified. No county ordinance adoption or project approval is established.",
+    "contextNote": "The October 27 work session and separate 5:55 PM public hearing concerned different matters; that public hearing was not on the data-center ordinance. November 14 verification update: the county’s November 12 Planning Commission agenda contains the proposed “essential” definition, and Times Leader reports that the commission recommended the amended draft to County Council. December 5 update: The county posted an agenda for a public hearing on December 8 at 5:30 PM in the Council Meeting Room of the Luzerne County Courthouse, with virtual participation available. No county ordinance adoption or project approval is established.",
     "url": "https://www.timesleader.com/news/1763488/luzerne-county-council-set-to-discuss-data-center-zoning-ordinance",
     "categories": [
       "Luzerne County",
@@ -294,6 +298,10 @@
       {
         "label": "Times Leader · November 12 commission decision",
         "url": "https://www.timesleader.com/news/1765311/backup-generator-use-clarified-in-luzerne-countys-proposed-data-center-zoning-ordinance"
+      },
+      {
+        "label": "Official county public hearing agenda · December 8",
+        "url": "https://www.luzernecounty.org/AgendaCenter/ViewFile/Agenda/_12082026-5067"
       }
     ]
   },
@@ -330,7 +338,7 @@
     "source": "Times Leader",
     "type": "Local Reporting / Proposed Zoning",
     "summary": "Hazle Township's Planning Department held a special meeting October 29 at Hazleton Area High School to receive public comments on proposed zoning amendments for data centers and associated energy infrastructure. Residents raised questions about setbacks, environmental safeguards and the approval pathway. A revised township review draft dated November 5 would create an Energy and Technology Overlay District where data centers and accessory uses would be permitted by right, subject to the draft's other requirements. The ordinance has not been adopted.",
-    "contextNote": "Updated October 30 with Times Leader reporting. Originally published here October 25 as a meeting announcement; the meeting was rescheduled from earlier dates and held October 29 at 6 PM in the Hazleton Area High School auditorium, 1601 W. 23rd Street. At that meeting, the solicitor identified December 7 as the curative-amendment deadline. The township later posted a November 5 review draft that superseded the earlier draft description. A subsequent township legal notice, reproduced by NoticeRegistry, schedules a December 7 public hearing at 6 PM at the same auditorium, followed by a special meeting where supervisors may consider enactment. The Project Hazelnut appeal, Commonwealth Court 827 CD 2026, was listed as active when last checked October 30. The zoning hearing is a separate proceeding.",
+    "contextNote": "Updated October 30 with Times Leader reporting. Originally published here October 25 as a meeting announcement; the meeting was rescheduled from earlier dates and held October 29 at 6 PM in the Hazleton Area High School auditorium, 1601 W. 23rd Street. At that meeting, the solicitor identified December 7 as the curative-amendment deadline. The township later posted a November 5 review draft that superseded the earlier draft description. A subsequent township legal notice, reproduced by NoticeRegistry, schedules a December 7 public hearing at 6 PM at the same auditorium, followed by a special meeting where supervisors may consider enactment. The Project Hazelnut appeal, Commonwealth Court 827 CD 2026, was listed as active when last checked October 30. The zoning hearing is a separate proceeding. December 5 update: The township postponed the December 7 hearing and the special meeting that was to follow. The proposed ordinance remains under consideration. The township will advertise a new hearing date.",
     "url": "https://www.timesleader.com/news/1763912/hazle-twp-residents-debate-proposed-data-center-ordinance",
     "categories": [
       "Luzerne County",
@@ -354,6 +362,10 @@
       {
         "label": "Reproduced Hazle Township legal notice · December 7 hearing",
         "url": "https://www.noticeregistry.com/pennsylvania/notice/public-hearing-hazle-township-2494496"
+      },
+      {
+        "label": "Official township postponement notice",
+        "url": "https://www.hazletownship.com/images/Postponement_notice_for_12.7.26_hearing_and_special_meeting.pdf"
       }
     ]
   },
@@ -532,8 +544,14 @@
     ],
     "relatedProject": "smithfield-gateway",
     "summary": "Smithfield Township’s Gateway project hub now includes a second township-engineer review and a Monroe County Planning Commission courtesy review. The documents raise unresolved questions involving water capacity, grid reinforcement, acoustical-model compliance, screening, lighting and emergency planning. These are technical review comments, not a decision on the pending conditional-use application, and, at the time, no replacement hearing date had been announced.",
-    "contextNote": "Official township source. Review comments are not a decision; check the township project hub for hearing notices.",
-    "url": "https://smithfieldtownship.com/odp/gatewaydc/"
+    "contextNote": "Official township source. Review comments are not a decision; check the township project hub for hearing notices. December 5 update: The township engineer’s December 3 review of the revised filing says the sound analysis still falls short of township ordinance requirements and requests a revised emergency response plan. The review cites the applicant’s estimate of 5,000–10,000 gallons per day for routine operations under its proposed cooling approach.",
+    "url": "https://smithfieldtownship.com/odp/gatewaydc/",
+    "supportingSources": [
+      {
+        "label": "Township engineer review No. 3 · December 3",
+        "url": "https://smithfieldtownship.com/wp-content/uploads/2026/12/Smithfield-Gateway-Data-Center_Conditional-Use-Review-No.-3.pdf"
+      }
+    ]
   },
   {
     "id": "story-26",
@@ -696,7 +714,7 @@
     ],
     "relatedProject": "shawnee-walker",
     "summary": "DEP’s stormwater-permit review covers the Bushkill Falls–Birchwood Lakes transmission segment through Lehman and Delaware townships, with stream, wetland and land-disturbance concerns.",
-    "contextNote": "This article covers an earlier comment period. DEP later scheduled a November 18 hearing for application PAD520068 and accepts additional written comments through December 2, 2026.",
+    "contextNote": "This article covers an earlier comment period. DEP later scheduled a November 18 hearing for application PAD520068 and set December 2, 2026 as the deadline for additional written comments. A permit decision has not been verified.",
     "url": "https://www.pikecountycourier.com/news/local-news/pike-county-pa-dep-inviting-comments-on-substation-transmission-line-project-BD6104928",
     "supportingSources": [
       {
