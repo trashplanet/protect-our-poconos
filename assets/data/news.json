@@ -133,7 +133,7 @@
       "Policy & Zoning"
     ],
     "summary": "Salem Township supervisors approved expansions of the Special Data Center Overlay District on October 27, including changes associated with 4-3 Glennbrook Group's proposed Salem 3 campus and Moores 109 LLC's approximately 185-acre Salem 4 expansion. The decisions authorize zoning changes but do not constitute land-development or construction approval for either project.",
-    "contextNote": "The Times Leader report is dated October 27; this site added it October 30. The Salem 3 proposal involves a planned 4,466-acre campus with developer-projected potential electricity demand of up to 4 GW. These scale and investment figures remain projections, rather than established operating capacity or completed investment.",
+    "contextNote": "The Times Leader report is dated October 27; this site added it October 30. The Salem 3 proposal involves a planned 4,466-acre campus with developer-projected potential electricity demand of up to 4 GW. These scale and investment figures remain projections, rather than established operating capacity or completed investment. December 7 update: Pennsylvania DEP announced separate binding GRID agreements covering Amazon’s and QTS’s projects in Salem Township. DEP reported local approvals for those projects. The announcement does not establish that either Salem 3 or Salem 4 has received a state environmental permit or final construction approval.",
     "url": "https://www.timesleader.com/news/1763673/salem-twp-approves-overlay-district-expansion",
     "supportingSources": [
       {
@@ -143,6 +143,10 @@
       {
         "label": "Developer · potential acreage and power demand",
         "url": "https://4-3consulting.com/current-projects/"
+      },
+      {
+        "label": "Official DEP announcement · December 4 GRID agreements",
+        "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts"
       }
     ],
     "id": "story-40",
@@ -750,8 +754,14 @@
     ],
     "relatedProject": null,
     "summary": "An explainer of Pennsylvania’s new data-center executive order: what it requires of developers, where discretion remains, and what is still unresolved.",
-    "contextNote": "",
-    "url": "https://www.spotlightpa.org/news/2026/08/pennsylvania-data-center-executive-order-shapiro-explainer-environment/"
+    "contextNote": " December 7 update: DEP announced its first four binding GRID agreements on December 4, covering three Amazon sites and one QTS site. DEP’s implementation update says applicable permit review begins after the developer signs the required agreement and secures local approval. State permit issuance remains a separate step.",
+    "url": "https://www.spotlightpa.org/news/2026/08/pennsylvania-data-center-executive-order-shapiro-explainer-environment/",
+    "supportingSources": [
+      {
+        "label": "Official DEP announcement · December 4 GRID agreements",
+        "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts"
+      }
+    ]
   },
   {
     "id": "story-5",
