@@ -11,7 +11,7 @@
     ],
     "relatedProject": null,
     "summary": "DEP scheduled a November 23 public meeting at 5:30 PM and a hearing at 7:30 PM at Cedar Crest College’s Alumnae Hall in Allentown. The hearing concerns stormwater and waterway permit applications for the proposed Project Atlas data center in South Whitehall Township.",
-    "contextNote": "The November 23 hearing date has passed. The November 20 DEP notice lists December 7 as the written comment deadline. See the notice for written comment instructions. A permit decision has not been verified.",
+    "contextNote": "The November 23 hearing date has passed. DEP set December 7 as its written comment deadline. A permit decision has not been verified.",
     "url": "https://www.pa.gov/agencies/dep/newsroom/2026-11-20-dep-to-host-public-meeting-and-hearing-on-proposed-project-atlas-data-center"
   },
   {
@@ -214,13 +214,17 @@
       "Meetings & Hearings"
     ],
     "relatedProject": "smithfield-gateway",
-    "summary": "Smithfield Township and the applicant reached an October 21 agreement limiting the scheduled October 28 Board hearing to party-status matters. The township now lists a continued conditional-use hearing for December 9, 2026. The township confirmed October 28 was limited to party status and posted revised plans November 25.",
-    "contextNote": "The October 21 correspondence records the planned scope of the October 28 hearing. The township’s November 25 update confirms that the October 28 hearing took place and concerned party status. December 9 is the last hearing at which the Board will consider party-status applications. Email applications by the end of December 8 or bring them to the hearing.",
+    "summary": "Smithfield Township and the applicant reached an October 21 agreement limiting the scheduled October 28 Board hearing to party-status matters. The township confirmed that the October 28 hearing took place and concerned party status, and posted revised plans November 25. The continued conditional-use hearing took place on December 9, 2026.",
+    "contextNote": "December 11 update: Local Unfiltered reports that supervisors finished considering party-status applications and began hearing the applicant’s testimony on December 9. The proceeding is expected to continue in January 2027. An exact date is awaiting an official township notice.",
     "url": "https://smithfieldtownship.com/wp-content/uploads/2026/10/2026.10.21-Response-to-Applicant.pdf",
     "supportingSources": [
       {
         "label": "Official township update · revised plans and party-status instructions",
         "url": "https://smithfieldtownship.com/odp/gatewaydc/"
+      },
+      {
+        "label": "Local Unfiltered · December 11 hearing recap",
+        "url": "https://www.localunfiltered.com/monroe/buzz/2026-12-11/smithfield-data-center-decision-slips-to-2027"
       }
     ]
   },
@@ -277,8 +281,8 @@
     "date": "2026-10-26",
     "source": "Times Leader / Luzerne County",
     "type": "Official County Update",
-    "summary": "Luzerne County Council discussed a proposed data-center zoning amendment at its October 27 work session. The county Planning Commission recommended revised language November 12 clarifying when a data center could qualify as “essential” for restricted backup-generator operation. The proposal would establish special-exception review and operating standards in 19 county-zoned municipalities; County Council has not adopted it.",
-    "contextNote": "The October 27 work session and separate 5:55 PM public hearing concerned different matters; that public hearing was not on the data-center ordinance. November 14 verification update: the county’s November 12 Planning Commission agenda contains the proposed “essential” definition, and Times Leader reports that the commission recommended the amended draft to County Council. December 5 update: The county posted an agenda for a public hearing on December 8 at 5:30 PM in the Council Meeting Room of the Luzerne County Courthouse, with virtual participation available. No county ordinance adoption or project approval is established.",
+    "summary": "Luzerne County Council discussed a proposed data-center zoning amendment at its October 27 work session. The county Planning Commission recommended revised language November 12 clarifying when a data center could qualify as “essential” for restricted backup-generator operation. The proposal would establish special-exception review and operating standards in 19 county-zoned municipalities; Final adoption has not been verified.",
+    "contextNote": "The October 27 work session and separate 5:55 PM public hearing concerned different matters; that public hearing was not on the data-center ordinance. November 14 verification update: the county’s November 12 Planning Commission agenda contains the proposed “essential” definition, and Times Leader reports that the commission recommended the amended draft to County Council. December 5 update: The county posted an agenda for a public hearing on December 8 at 5:30 PM in the Council Meeting Room of the Luzerne County Courthouse, with virtual participation available. No county ordinance adoption or project approval is established. December 9 update: The advertised December 8 hearing date has passed. The revised voting-session agenda lists the motion to introduce the ordinance among the items removed. The separate public hearing’s outcome and any next date have not been verified.",
     "url": "https://www.timesleader.com/news/1763488/luzerne-county-council-set-to-discuss-data-center-zoning-ordinance",
     "categories": [
       "Luzerne County",
@@ -306,6 +310,10 @@
       {
         "label": "Official county public hearing agenda · December 8",
         "url": "https://www.luzernecounty.org/AgendaCenter/ViewFile/Agenda/_12082026-5067"
+      },
+      {
+        "label": "Revised county voting agenda · December 8",
+        "url": "https://www.luzernecounty.org/AgendaCenter/ViewFile/Agenda/_12082026-5069"
       }
     ]
   },
@@ -396,8 +404,8 @@
     "source": "Times Leader",
     "type": "Local Reporting / Municipal Zoning Decision",
     "title": "Plains Township rejects proposed data-center overlay expansion",
-    "summary": "Plains Township's Board of Commissioners voted October 22 to reject a proposed technology and energy overlay district that would have allowed data-center development on land currently zoned for conservation. Commissioners instead plan to draft a revised ordinance allowing data centers within the existing Industrial District through conditional-use review. A public hearing on the replacement ordinance will be scheduled, but no date has been announced.",
-    "contextNote": "The decision rejects the proposed zoning expansion, not data-center development throughout the township. The replacement regulations have not been enacted. No specific data-center application was identified in the reporting.",
+    "summary": "Plains Township’s Board of Commissioners rejected a proposed technology and energy overlay district for land zoned for conservation. The township’s revised draft would allow data centers in the existing Industrial District through conditional-use review.",
+    "contextNote": "December 10 update: Times Leader reports that the township scheduled a December 21 hearing at 6 PM on its industrial-district zoning proposal and a separate December 28 hearing at 5:30 PM on a curative amendment filed by Mudiita Land Holdings LLC. The report lists Fox Hill Fire House, 50 Second St., Plains, for both. Confirm arrangements with the township before attending. Both measures are proposals.",
     "categories": [
       "Luzerne County",
       "Wider Northeast PA",
@@ -409,6 +417,10 @@
       {
         "label": "Township zoning records · proposal background",
         "url": "https://www.plainstownship.org/departments/zoning-ordinance/"
+      },
+      {
+        "label": "Times Leader · December 10 hearing and curative-amendment coverage",
+        "url": "https://www.timesleader.com/news/1771152/plains-twp-hearings-to-tackle-data-center-zoning-developer-challenge"
       }
     ]
   },
