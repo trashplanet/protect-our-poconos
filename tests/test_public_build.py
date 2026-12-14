@@ -131,7 +131,7 @@ class PublicBuildTests(unittest.TestCase):
             [(story['url'], story['date'], story['title']) for story in latest],
         )
 
-    def test_upcoming_calendar_retires_completed_events(self):
+    def test_upcoming_calendar_retires_completed_and_postponed_events(self):
         page = (build.OUT / 'news/index.html').read_text()
         deadlines = re.search(r'<div class="deadline-strip">.*?</section>', page, re.S)[0]
         self.assertNotIn('2026-10-', deadlines)
@@ -147,11 +147,12 @@ class PublicBuildTests(unittest.TestCase):
         self.assertNotIn('datetime="2026-12-07T18:00:00-05:00"', deadlines)
         self.assertNotIn('datetime="2026-12-08"', deadlines)
         self.assertNotIn('datetime="2026-12-09T18:00:00-05:00"', deadlines)
-        self.assertIn('datetime="2026-12-17T18:00:00-05:00"', deadlines)
-        self.assertIn('270 Little Gap Road, Palmerton, PA 18071', deadlines)
+        self.assertNotIn('datetime="2026-12-17T18:00:00-05:00"', deadlines)
+        self.assertIn('Lower Towamensing hearing postponed', deadlines)
         home = (build.OUT / 'index.html').read_text()
         next_card = re.search(r'<a class="meeting-card hero-meeting-card".*?</a>', home, re.S)[0]
-        self.assertIn('THURSDAY, DECEMBER 17 · 6 PM', next_card)
+        self.assertIn('DECEMBER 17 HEARING POSTPONED', next_card)
+        self.assertNotIn('6 PM', next_card)
         self.assertIn('Lower Towamensing data-center zoning hearing', next_card)
         self.assertIn('https://www.lowertowamensing.org/', next_card)
         self.assertNotIn('Tobyhanna zoning challenge', next_card)
