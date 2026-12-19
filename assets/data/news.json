@@ -413,7 +413,7 @@
     "type": "Local Reporting / Municipal Zoning Decision",
     "title": "Plains Township rejects proposed data-center overlay expansion",
     "summary": "Plains Township’s Board of Commissioners rejected a proposed technology and energy overlay district for land zoned for conservation. The township’s revised draft would allow data centers in the existing Industrial District through conditional-use review.",
-    "contextNote": "December 10 update: Times Leader reports that the township scheduled a December 21 hearing at 6 PM on its industrial-district zoning proposal and a separate December 28 hearing at 5:30 PM on a curative amendment filed by Mudiita Land Holdings LLC. The report lists Fox Hill Fire House, 50 Second St., Plains, for both. Confirm arrangements with the township before attending. Both measures are proposals.",
+    "contextNote": "December 16 verification update. Published township legal notices list a December 21 hearing at 6 PM on the township’s proposed industrial-district zoning rules and a separate December 28 hearing at 5:30 PM on Mudiita Land Holdings LLC’s curative amendment. Both notices give the Second Avenue Fire Station, 50 Second Street, Plains, as the venue.",
     "categories": [
       "Luzerne County",
       "Wider Northeast PA",
@@ -429,6 +429,14 @@
       {
         "label": "Times Leader · December 10 hearing and curative-amendment coverage",
         "url": "https://www.timesleader.com/news/1771152/plains-twp-hearings-to-tackle-data-center-zoning-developer-challenge"
+      },
+      {
+        "label": "Reproduced township legal notice · December 21",
+        "url": "https://www.noticeregistry.com/pennsylvania/notice/public-hearing-plains-2508081"
+      },
+      {
+        "label": "Reproduced township legal notice · December 28",
+        "url": "https://www.noticeregistry.com/pennsylvania/notice/public-hearing-plains-2511615"
       }
     ]
   },
@@ -774,9 +782,13 @@
     ],
     "relatedProject": null,
     "summary": "An explainer of Pennsylvania’s new data-center executive order: what it requires of developers, where discretion remains, and what is still unresolved.",
-    "contextNote": " December 7 update: DEP announced its first four binding GRID agreements on December 4, covering three Amazon sites and one QTS site. DEP’s implementation update says applicable permit review begins after the developer signs the required agreement and secures local approval. State permit issuance remains a separate step.",
+    "contextNote": " December 7 update: DEP announced its first four binding GRID agreements on December 4, covering three Amazon sites and one QTS site. Executive Order 2026-05 provides rolling review for eligible projects with signed agreements and requires documentation of applicable local approvals before DEP issues permits.",
     "url": "https://www.spotlightpa.org/news/2026/08/pennsylvania-data-center-executive-order-shapiro-explainer-environment/",
     "supportingSources": [
+      {
+        "label": "Executive Order 2026-05 · permit review and issuance",
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/governor/documents/eo2026_05_protecting%20pennsylvania%20consumers%20from%20data%20center%20impacts_final_executed.pdf#page=3"
+      },
       {
         "label": "Official DEP announcement · December 4 GRID agreements",
         "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts"
