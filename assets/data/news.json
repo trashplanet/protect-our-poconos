@@ -80,7 +80,7 @@
     ],
     "relatedProject": "project-hazelnut",
     "summary": "Hazle Township posted a revised November 5 review draft that would create an Energy and Technology Overlay District. Within that proposed overlay, the draft would permit data centers and accessory uses by right, subject to the draft’s other requirements. The ordinance has not been adopted, and the zoning process does not approve Project Hazelnut or resolve its separate court appeal.",
-    "contextNote": "November 5 is the date printed on the township review draft; this site added it November 9. The draft replaces the earlier zoning description in this site’s October 25 meeting article. November 21 verification update: the township also posted proposed overlay maps dated November 11. These depict draft zoning, not Project Hazelnut approval. The township has not posted an enacted ordinance in the reviewed materials. November 29 update: A reproduced township legal notice lists a December 7 public hearing at 6 PM at Hazleton Area High School, followed by a special meeting where supervisors may consider enactment. December 5 update: The township postponed the December 7 hearing and the special meeting that was to follow. The proposed ordinance remains under consideration. The township will advertise a new hearing date.",
+    "contextNote": "November 5 is the date printed on the township review draft; this site added it November 9. The draft replaces the earlier zoning description in this site’s October 25 meeting article. November 21 verification update: the township also posted proposed overlay maps dated November 11. These depict draft zoning, not Project Hazelnut approval. The township has not posted an enacted ordinance in the reviewed materials. November 29 update: A reproduced township legal notice lists a December 7 public hearing at 6 PM at Hazleton Area High School, followed by a special meeting where supervisors may consider enactment. December 5 update: The township postponed the December 7 hearing and the special meeting that was to follow. The proposed ordinance remains under consideration. December 19 update. The township calendar lists January 12, 2027, at 6 PM at Hazleton Area High School. The published legal notice schedules a public hearing on the proposed overlay, followed by a special meeting where supervisors may vote on the draft.",
     "url": "https://www.hazletownship.com/documents/data-center-ordinance",
     "supportingSources": [
       {
@@ -98,6 +98,10 @@
       {
         "label": "Official township postponement notice",
         "url": "https://www.hazletownship.com/images/Postponement_notice_for_12.7.26_hearing_and_special_meeting.pdf"
+      },
+      {
+        "label": "Reproduced Hazle Township legal notice · January 12 hearing",
+        "url": "https://www.noticeregistry.com/pennsylvania/notice/public-hearing-hazle-township-2513995"
       }
     ]
   },
@@ -358,7 +362,7 @@
     "source": "Times Leader",
     "type": "Local Reporting / Proposed Zoning",
     "summary": "Hazle Township's Planning Department held a special meeting October 29 at Hazleton Area High School to receive public comments on proposed zoning amendments for data centers and associated energy infrastructure. Residents raised questions about setbacks, environmental safeguards and the approval pathway. A revised township review draft dated November 5 would create an Energy and Technology Overlay District where data centers and accessory uses would be permitted by right, subject to the draft's other requirements. The ordinance has not been adopted.",
-    "contextNote": "Updated October 30 with Times Leader reporting. Originally published here October 25 as a meeting announcement; the meeting was rescheduled from earlier dates and held October 29 at 6 PM in the Hazleton Area High School auditorium, 1601 W. 23rd Street. At that meeting, the solicitor identified December 7 as the curative-amendment deadline. The township later posted a November 5 review draft that superseded the earlier draft description. A subsequent township legal notice, reproduced by NoticeRegistry, schedules a December 7 public hearing at 6 PM at the same auditorium, followed by a special meeting where supervisors may consider enactment. The Project Hazelnut appeal, Commonwealth Court 827 CD 2026, was listed as active when last checked October 30. The zoning hearing is a separate proceeding. December 5 update: The township postponed the December 7 hearing and the special meeting that was to follow. The proposed ordinance remains under consideration. The township will advertise a new hearing date.",
+    "contextNote": "Updated October 30 with Times Leader reporting. Originally published here October 25 as a meeting announcement; the meeting was rescheduled from earlier dates and held October 29 at 6 PM in the Hazleton Area High School auditorium, 1601 W. 23rd Street. At that meeting, the solicitor identified December 7 as the curative-amendment deadline. The township later posted a November 5 review draft that superseded the earlier draft description. A subsequent township legal notice, reproduced by NoticeRegistry, schedules a December 7 public hearing at 6 PM at the same auditorium, followed by a special meeting where supervisors may consider enactment. The Project Hazelnut appeal, Commonwealth Court 827 CD 2026, was listed as active when last checked October 30. The zoning hearing is a separate proceeding. December 5 update: The township postponed the December 7 hearing and the special meeting that was to follow. The proposed ordinance remains under consideration. December 19 update. The township calendar lists January 12, 2027, at 6 PM at Hazleton Area High School. The published legal notice schedules a public hearing on the proposed overlay, followed by a special meeting where supervisors may vote on the draft.",
     "url": "https://www.timesleader.com/news/1763912/hazle-twp-residents-debate-proposed-data-center-ordinance",
     "categories": [
       "Luzerne County",
@@ -386,6 +390,10 @@
       {
         "label": "Official township postponement notice",
         "url": "https://www.hazletownship.com/images/Postponement_notice_for_12.7.26_hearing_and_special_meeting.pdf"
+      },
+      {
+        "label": "Reproduced Hazle Township legal notice · January 12 hearing",
+        "url": "https://www.noticeregistry.com/pennsylvania/notice/public-hearing-hazle-township-2513995"
       }
     ]
   },
@@ -395,9 +403,23 @@
     "date": "2026-10-21",
     "source": "WVIA",
     "type": "Local Reporting / Conditional-Use Decision",
-    "summary": "Archbald Borough Council unanimously denied the conditional-use application for Cornell Realty Management's proposed 14-building Wildcat Ridge Data Center Campus on approximately 578 acres. The October 21 decision followed nine hearings. A potential appeal has not been confirmed.",
-    "contextNote": "Lackawanna County reporting. This is a decision on the Wildcat Ridge application; it does not establish a borough-wide data-center ban or confirm an appeal.",
+    "summary": "Archbald Borough Council unanimously denied the conditional-use application for Cornell Realty Management's proposed 14-building Wildcat Ridge Data Center Campus on approximately 578 acres. The October 21 decision followed nine hearings. WVIA reported that Cornell appealed the denial in Lackawanna County Court on November 19.",
+    "contextNote": "The borough’s written decision denied the application. In a legal notice published in December, Cornell claimed its application was deemed approved because the borough had missed a statutory deadline. A court ruling on the developer’s claim remains unverified.",
     "url": "https://www.wvia.org/news/local/2026-10-21/archbald-council-unanimously-denies-zoning-for-hyperscale-data-center-campus-in-borough",
+    "supportingSources": [
+      {
+        "label": "Archbald Borough Council · written decision",
+        "url": "https://cms2.revize.com/revize/boroughofarchbaldpa/Documents/Departments/Zoning%20and%20Code%20Enforcement/Conditional%20Use%20Applications/Wildcat%20Ridge/CORR%20-%20Wildcat%20Ridge%20-%20Letter%20to%20Parties%20Regarding%20Council%20Decision%2810.22.26%29_Redacted.pdf#page=23"
+      },
+      {
+        "label": "WVIA · November 20 appeal coverage",
+        "url": "https://www.wvia.org/news/local/2026-11-20/data-center-developer-appeals-archbald-borough-councils-decision-to-deny-zoning-for-the-wildcat-ridge-data-center"
+      },
+      {
+        "label": "Reproduced applicant notice · deemed-approval claim",
+        "url": "https://www.noticeregistry.com/pennsylvania/notice/public-hearing-archbald-2510891"
+      }
+    ],
     "categories": [
       "Lackawanna County",
       "Wider Northeast PA",
@@ -413,7 +435,7 @@
     "type": "Local Reporting / Municipal Zoning Decision",
     "title": "Plains Township rejects proposed data-center overlay expansion",
     "summary": "Plains Township’s Board of Commissioners rejected a proposed technology and energy overlay district for land zoned for conservation. The township’s revised draft would allow data centers in the existing Industrial District through conditional-use review.",
-    "contextNote": "December 16 verification update. Published township legal notices list a December 21 hearing at 6 PM on the township’s proposed industrial-district zoning rules and a separate December 28 hearing at 5:30 PM on Mudiita Land Holdings LLC’s curative amendment. Both notices give the Second Avenue Fire Station, 50 Second Street, Plains, as the venue.",
+    "contextNote": "December 16 verification update. Published township legal notices list a December 21 hearing at 6 PM on the township’s proposed industrial-district zoning rules and a separate December 28 hearing at 5:30 PM on Mudiita Land Holdings LLC’s curative amendment. Both notices give the Second Avenue Fire Station, 50 Second Street, Plains, as the venue. The township website pairs December 28 with Tuesday. December 28 falls on Monday, as stated in the published legal notice. Confirm the schedule with the township before traveling.",
     "categories": [
       "Luzerne County",
       "Wider Northeast PA",
