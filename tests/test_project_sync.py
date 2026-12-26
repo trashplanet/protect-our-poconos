@@ -35,14 +35,14 @@ class ProjectSyncTests(unittest.TestCase):
         self.assertNotIn('data-event-date="2026-09-09"', action)
         self.assertNotIn('data-event-date="2026-09-23"', action)
 
-    def test_expired_hearings_have_no_upcoming_deadline(self):
+    def test_project_deadlines_follow_current_hearing_notices(self):
         values = sync.values_from(sync.Document(self.tracker))
-        self.assertNotIn('smithfield-gateway.deadline-iso', values)
+        self.assertEqual(values['smithfield-gateway.deadline-iso'], '2027-01-13')
         self.assertNotIn('pennsylvania-glacial-till.deadline-iso', values)
         self.assertIn('December 9, 2026', values['smithfield.hearing-update'])
         self.assertIn('the October 28 hearing addressed party status', values['smithfield.hearing-update'])
         self.assertIn('finished considering party-status requests', values['smithfield.hearing-update'])
-        self.assertIn('awaiting an official notice', values['smithfield.hearing-update'])
+        self.assertIn('January 13 and 27, 2027', values['smithfield.hearing-update'])
 
     def test_categories_change_derived_totals(self):
         changed = self.tracker.replace('data-category="rumors"', 'data-category="data-centers"')

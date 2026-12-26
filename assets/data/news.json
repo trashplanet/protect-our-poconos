@@ -28,12 +28,16 @@
     ],
     "relatedProject": "pennsylvania-glacial-till",
     "summary": "A township Zoning Hearing Board notice scheduled a continued validity-challenge hearing on Ordinance No. 580 for November 10, 2026, at Pocono Summit Volunteer Fire Company. The challenge concerns the data-center overlay associated with the Pennsylvania Glacial Till proposal. The hearing date has passed; an outcome or further continuation has not been independently verified. This was not a project-approval hearing.",
-    "contextNote": "The public notice appeared November 3; this site added it November 9. November 11 verification update: the scheduled hearing date has passed, but no ruling or further hearing date was established in the sources checked. Do not infer an outcome from the notice. November 22 verification update: MonroeCountyPA.com reproduces a notice listing a November 23 continuation at 5 PM at Kalahari Resorts, Kilimanjaro Suite 1. The reported November 23 date has passed. A direct township notice, the outcome of the proceedings and any later continuation remain unverified.",
+    "contextNote": "The public notice appeared November 3; this site added it November 9. November 11 verification update: the scheduled hearing date has passed, but no ruling or further hearing date was established in the sources checked. Do not infer an outcome from the notice. November 22 verification update: MonroeCountyPA.com reproduces a notice listing a November 23 continuation at 5 PM at Kalahari Resorts, Kilimanjaro Suite 1. The reported November 23 date has passed. December 26 update: Protect Rural Tobyhanna Township, a group challenging the overlay, lists a possible continuation on January 28, 2027, at 5 PM at Kalahari Resort. An official notice and any ruling remain unverified.",
     "url": "https://www.poconorecord.com/public-notices/notice/11/03/2026/public-notice-notice-is-hereby-given-2026-11-03-pocono-record-pennsylvania-1a1a27a5e5a",
     "supportingSources": [
       {
         "label": "Regional media · reproduced notice for November 23",
         "url": "https://monroecountypa.com/news/tobyhanna-township-hearing-challenge-data-center-overlay-ordinance"
+      },
+      {
+        "label": "Protect Rural Tobyhanna Township · community report of possible January continuation",
+        "url": "https://protectruraltobyhannatownship.org/"
       }
     ]
   },
@@ -223,11 +227,11 @@
     ],
     "relatedProject": "smithfield-gateway",
     "summary": "Smithfield Township and the applicant reached an October 21 agreement limiting the scheduled October 28 Board hearing to party-status matters. The township confirmed that the October 28 hearing took place and concerned party status, and posted revised plans November 25. The continued conditional-use hearing took place on December 9, 2026.",
-    "contextNote": "December 11 update: Local Unfiltered reports that supervisors finished considering party-status applications and began hearing the applicant’s testimony on December 9. The proceeding is expected to continue in January 2027. An exact date is awaiting an official township notice.",
+    "contextNote": "December 11 update: Local Unfiltered reports that supervisors finished considering party-status applications and began hearing the applicant’s testimony on December 9. December 22 township update: The continued hearing is scheduled for January 13 and 27, 2027, both at 6 PM at J.T. Lambert Intermediate School. The township says party-status applications are closed and public comment will be accepted at the conclusion of the full hearing, which may extend beyond those dates.",
     "url": "https://smithfieldtownship.com/wp-content/uploads/2026/10/2026.10.21-Response-to-Applicant.pdf",
     "supportingSources": [
       {
-        "label": "Official township update · revised plans and party-status instructions",
+        "label": "Official township update · January continuation dates and participation",
         "url": "https://smithfieldtownship.com/odp/gatewaydc/"
       },
       {
@@ -404,7 +408,7 @@
     "source": "WVIA",
     "type": "Local Reporting / Conditional-Use Decision",
     "summary": "Archbald Borough Council unanimously denied the conditional-use application for Cornell Realty Management's proposed 14-building Wildcat Ridge Data Center Campus on approximately 578 acres. The October 21 decision followed nine hearings. WVIA reported that Cornell appealed the denial in Lackawanna County Court on November 19.",
-    "contextNote": "The borough’s written decision denied the application. In a legal notice published in December, Cornell claimed its application was deemed approved because the borough had missed a statutory deadline. A court ruling on the developer’s claim remains unverified.",
+    "contextNote": "The borough’s written decision denied the application. In a legal notice published December 11 and 18, Cornell claimed its application was deemed approved because the borough had missed a statutory deadline. The notice says the borough disputes that claim and identifies the Lackawanna County land-use appeal as case 2026-CV-9023. A court ruling on the developer’s claim remains unverified.",
     "url": "https://www.wvia.org/news/local/2026-10-21/archbald-council-unanimously-denies-zoning-for-hyperscale-data-center-campus-in-borough",
     "supportingSources": [
       {
@@ -434,8 +438,8 @@
     "source": "Times Leader",
     "type": "Local Reporting / Municipal Zoning Decision",
     "title": "Plains Township rejects proposed data-center overlay expansion",
-    "summary": "Plains Township’s Board of Commissioners rejected a proposed technology and energy overlay district for land zoned for conservation. The township’s revised draft would allow data centers in the existing Industrial District through conditional-use review.",
-    "contextNote": "December 16 verification update. Published township legal notices list a December 21 hearing at 6 PM on the township’s proposed industrial-district zoning rules and a separate December 28 hearing at 5:30 PM on Mudiita Land Holdings LLC’s curative amendment. Both notices give the Second Avenue Fire Station, 50 Second Street, Plains, as the venue. The township website pairs December 28 with Tuesday. December 28 falls on Monday, as stated in the published legal notice. Confirm the schedule with the township before traveling.",
+    "summary": "Plains Township’s Board of Commissioners rejected a proposed technology and energy overlay district for land zoned for conservation. Times Leader reports that commissioners later approved separate rules allowing data centers by conditional use in the existing I-1 Industrial District on December 21.",
+    "contextNote": "December 23 verification update: The December 21 hearing and vote concerned the township’s own zoning rules. The separate hearing on Mudiita Land Holdings LLC’s curative amendment is scheduled for Monday, December 28 at 5:30 PM at Second Avenue Fire Station, 50 Second Street, Plains. The township’s current notice and the published legal notice agree on Monday, December 28. Confirm the schedule with the township before traveling.",
     "categories": [
       "Luzerne County",
       "Wider Northeast PA",
@@ -455,6 +459,10 @@
       {
         "label": "Reproduced township legal notice · December 21",
         "url": "https://www.noticeregistry.com/pennsylvania/notice/public-hearing-plains-2508081"
+      },
+      {
+        "label": "Times Leader · December 21 zoning vote and December 28 hearing",
+        "url": "https://www.timesleader.com/news/1772219/plains-twp-restricts-data-centers-to-i-1-zone-landowner-curative-amendment-hearing-set-for-dec-28"
       },
       {
         "label": "Reproduced township legal notice · December 28",
@@ -522,8 +530,18 @@
     ],
     "relatedProject": null,
     "summary": "Governor Josh Shapiro filed an October 15 petition seeking to intervene in a Pennsylvania Public Utility Commission proceeding concerning how PPL Electric allocates costs and reliability risks associated with large data centers. The petition supports an October 2 complaint from the Pennsylvania Office of Consumer Advocate and calls for stronger protections against shifting data-center-related infrastructure costs to existing electricity customers.",
-    "contextNote": "The administration supports separate rate classifications for large data centers, stronger requirements for allocating transmission and regional reliability costs, and safeguards against electricity supply disruptions. PPL already maintains a large-load rate schedule, but the Consumer Advocate argues its protections are insufficient. The proceeding remains active; no PUC ruling on the complaint has been established. The petition seeks party status; no grant of intervention or new customer charges or rate changes is established by this filing.",
-    "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov--shapiro-protects-customers-and-holds-data-center-developers"
+    "contextNote": "The administration supports separate rate classifications for large data centers, stronger requirements for allocating transmission and regional reliability costs, and safeguards against electricity supply disruptions. PPL already maintains a large-load rate schedule, but the Consumer Advocate argues its protections are insufficient. The proceeding remains active; no PUC ruling on the complaint has been established. The PUC scheduled public-input hearings for January 6 at 6 PM in Wilkes-Barre, January 12 at 6 PM in Harrisburg, and January 13 at 1 PM and 6 PM online or by phone. The commission encourages people who want to testify to pre-register by 10 AM on the day of their session. See the hearing notice for locations, joining instructions and registration.",
+    "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov--shapiro-protects-customers-and-holds-data-center-developers",
+    "supportingSources": [
+      {
+        "label": "Pennsylvania PUC · January public-input hearing notice",
+        "url": "https://www.puc.pa.gov/pcdocs/1964005.pdf"
+      },
+      {
+        "label": "Pennsylvania PUC · Consumer Advocate complaint docket",
+        "url": "https://www.puc.pa.gov/docket/C-2026-3065756"
+      }
+    ]
   },
   {
     "id": "story-31",
