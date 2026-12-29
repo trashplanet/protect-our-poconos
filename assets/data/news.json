@@ -822,7 +822,7 @@
     ],
     "relatedProject": null,
     "summary": "An explainer of Pennsylvania’s new data-center executive order: what it requires of developers, where discretion remains, and what is still unresolved.",
-    "contextNote": " December 7 update: DEP announced its first four binding GRID agreements on December 4, covering three Amazon sites and one QTS site. Executive Order 2026-05 provides rolling review for eligible projects with signed agreements and requires documentation of applicable local approvals before DEP issues permits.",
+    "contextNote": " December 7 update: DEP announced its first four binding GRID agreements on December 4, covering three Amazon sites and one QTS site. Executive Order 2026-05 provides rolling review for eligible projects with signed agreements and requires documentation of applicable local approvals before DEP issues permits. December 28 update: The Susquehanna River Basin Commission will take testimony January 28 at 5 PM on Amazon’s separate request to increase the approved consumptive-use limit at its PHL100 campus in Salem Township from 129,000 to up to 567,000 gallons per day, averaged over 30 days. Written comments are due February 8. The request is pending.",
     "url": "https://www.spotlightpa.org/news/2026/08/pennsylvania-data-center-executive-order-shapiro-explainer-environment/",
     "supportingSources": [
       {
@@ -832,6 +832,14 @@
       {
         "label": "Official DEP announcement · December 4 GRID agreements",
         "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts"
+      },
+      {
+        "label": "Federal Register · January 28 public hearing notice",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/html/2026-26348.htm"
+      },
+      {
+        "label": "Susquehanna River Basin Commission · PHL100 public comment form",
+        "url": "https://www.srbc.gov/waav/Comment?approvalID=21912&pendingNumber=2026-094"
       }
     ]
   },

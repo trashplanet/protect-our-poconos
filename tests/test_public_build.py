@@ -164,6 +164,8 @@ class PublicBuildTests(unittest.TestCase):
                 '2027-01-13T18:00:00-05:00',
                 '2027-01-13T19:00:00-05:00',
                 '2027-01-27T18:00:00-05:00',
+                '2027-01-28T17:00:00-05:00',
+                '2027-02-08',
             ],
         )
         self.assertNotIn('Tobyhanna zoning challenge', next_card)
