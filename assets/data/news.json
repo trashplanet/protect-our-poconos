@@ -53,8 +53,8 @@
       "Meetings & Hearings"
     ],
     "relatedProject": null,
-    "summary": "Price Township scheduled a November 16, 2026, public hearing on its proposed 96.96-acre Data Center Overlay District, followed by a special supervisors meeting to consider adoption. The date has passed, but the hearing outcome and any ordinance vote have not been independently verified. The township previously said no data-center development application had been received; no project approval has been established.",
-    "contextNote": "The township public notice lists October 29 and November 5, 2026, publication dates; the displayed date uses its first publication. This site added the item November 9. The Monroe County Planning Commission’s November 10 meeting was canceled; no recommendation from that meeting has been verified. November 18 verification update: Price Township’s posted proposal and news pages still show the pre-hearing material, with no post-hearing decision found. December 14 verification update: Monroe County’s December 8 Planning Commission agenda listed the proposed overlay again. The agenda records no recommendation or township vote.",
+    "summary": "Price Township scheduled a November 16, 2026, public hearing on its proposed 96.96-acre Data Center Overlay District, followed by a special supervisors meeting to consider adoption. The Pennsylvania Data Center Ordinance Tracker reports that supervisors adopted Ordinance 26-1 on November 16. The adopted text and minutes have yet to be independently verified. The township previously said no data-center development application had been received; no project approval has been established.",
+    "contextNote": "The township public notice lists October 29 and November 5, 2026, publication dates; the displayed date uses its first publication. This site added the item November 9. The Monroe County Planning Commission’s November 10 meeting was canceled; no recommendation from that meeting has been verified. November 18 verification update: Price Township’s posted proposal and news pages still show the pre-hearing material, with no post-hearing decision found. December 14 verification update: Monroe County’s December 8 Planning Commission agenda listed the proposed overlay again. The agenda records no recommendation or township vote. December 30 update: The Pennsylvania Data Center Ordinance Tracker cites November 19 township minutes for the November 16 adoption and a subsequent 3–0 referral of the adopted ordinance for review of possible amendments.",
     "url": "https://www.pricetownship.org/home-page/page/public-information-regarding-proposed-data-center-zoning-ordinance-and-overlay",
     "supportingSources": [
       {
@@ -64,6 +64,10 @@
       {
         "label": "Monroe County Planning Commission agenda · December 8",
         "url": "https://www.monroecountypa.gov/getmedia/330c3d28-3e66-409a-a75a-f9e54c9293f5/2026-12-08-Planning-Commision-Agenda.pdf"
+      },
+      {
+        "label": "Independent ordinance tracker · reported adoption and referral",
+        "url": "https://padatacenterordinances.org/county/monroe/price-township"
       },
       {
         "label": "Published public notice transcription · October 29 and November 5",
@@ -439,7 +443,7 @@
     "type": "Local Reporting / Municipal Zoning Decision",
     "title": "Plains Township rejects proposed data-center overlay expansion",
     "summary": "Plains Township’s Board of Commissioners rejected a proposed technology and energy overlay district for land zoned for conservation. Times Leader reports that commissioners later approved separate rules allowing data centers by conditional use in the existing I-1 Industrial District on December 21.",
-    "contextNote": "December 23 verification update: The December 21 hearing and vote concerned the township’s own zoning rules. The separate hearing on Mudiita Land Holdings LLC’s curative amendment is scheduled for Monday, December 28 at 5:30 PM at Second Avenue Fire Station, 50 Second Street, Plains. The township’s current notice and the published legal notice agree on Monday, December 28. Confirm the schedule with the township before traveling.",
+    "contextNote": "December 23 verification update: The December 21 hearing and vote concerned the township’s own zoning rules. December 30 update: Times Leader reports that the separate December 28 hearing on Mudiita Land Holdings LLC’s curative amendment took place and commissioners granted party status to several people. The paper reports further sessions on January 20 and 26, 2027. Times and venues await official verification. The zoning challenge remains pending.",
     "categories": [
       "Luzerne County",
       "Wider Northeast PA",
@@ -463,6 +467,10 @@
       {
         "label": "Times Leader · December 21 zoning vote and December 28 hearing",
         "url": "https://www.timesleader.com/news/1772219/plains-twp-restricts-data-centers-to-i-1-zone-landowner-curative-amendment-hearing-set-for-dec-28"
+      },
+      {
+        "label": "Times Leader · December 28 hearing recap and reported continuation dates",
+        "url": "https://www.timesleader.com/news/1772974/plains-twp-data-center-hearings-begin-residents-jenkins-township-neighbor-granted-party-status"
       },
       {
         "label": "Reproduced township legal notice · December 28",

@@ -151,14 +151,15 @@ class PublicBuildTests(unittest.TestCase):
         self.assertIn('Lower Towamensing hearing postponed', deadlines)
         home = (build.OUT / 'index.html').read_text()
         next_card = re.search(r'<a class="meeting-card hero-meeting-card".*?</a>', home, re.S)[0]
-        self.assertIn('MONDAY, DECEMBER 28 · 5:30 PM', next_card)
-        self.assertIn('Plains Township — Mudiita zoning challenge', next_card)
+        self.assertIn('TUESDAY, JANUARY 5 · 5 PM', next_card)
+        self.assertIn('Archbald — Valley View data-center hearing', next_card)
         self.assertIn('href="/news/#dates-heading"', next_card)
         self.assertEqual(
             re.findall(r'<time datetime="([^"]+)">', deadlines),
             [
-                '2026-12-28T17:30:00-05:00',
+                '2027-01-05T17:00:00-05:00',
                 '2027-01-06T18:00:00-05:00',
+                '2027-01-07T17:00:00-05:00',
                 '2027-01-12T18:00:00-05:00',
                 '2027-01-13T13:00:00-05:00',
                 '2027-01-13T18:00:00-05:00',
